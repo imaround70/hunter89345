@@ -68,7 +68,7 @@
     "@csstools/postcss-global-data": "^4.0.0",
     "@hubspot/api-client": "^13.5.0",
     "@next/bundle-analyzer": "16.2.6",
-    "@sanity/vision": "^5.8.1",
+    "@sanity/vision": "^6.0.0",
     "@svgr/webpack": "^8.1.0",
     "@tailwindcss/postcss": "^4.1.18",
     "@theatre/core": "^0.7.2",
